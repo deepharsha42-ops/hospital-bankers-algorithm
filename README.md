@@ -65,8 +65,6 @@ This is an educational simulation.
 | :--- | :--- | :--- |
 | Harsha Deep Saa S | 26UGDS0727 | Banker's Algorithm & Safety Check |
 | Chethan Gowda TL | 26UGDS0732 | Surge Simulation & Testing |
-| Kishan KR | 1DS25AI049 | OS Concepts & Matrix Formulation |
-| Amith Shetty M | 1DS25AI010 | Presentation & Documentation |
 
 ## 10. How to Run
 Navigate to the project folder:
